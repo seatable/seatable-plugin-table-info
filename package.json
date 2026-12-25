@@ -98,5 +98,8 @@
     "webpack-manifest-plugin": "^4.0.2",
     "workbox-webpack-plugin": "^7.4.1",
     "worker-loader": "3.0.8"
+  },
+  "overrides": {
+    "axios": "~1.23.*"
   }
 }
